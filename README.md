@@ -38,12 +38,6 @@ npm run preview
 - Bag persists through refresh using LocalStorage.
 - Responsive layout, visible focus styles, semantic labels and reduced-motion support.
 
-## Before submission
-- Replace `Your Name` in the footer with your name.
-- Review and personalize the UI and code so you can explain every part in the engineering review.
-- Create a public GitHub repository and commit your work regularly.
-- Deploy the web build to Vercel or Netlify.
-- Record a 1–2 minute walkthrough and capture all five screens on mobile and desktop.
 
 ## Demo notes
 All products and payments are mock data. Do not enter real card information. The card form only validates field formats locally and no payment gateway is connected.
